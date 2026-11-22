@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { LogIn, Eye, EyeOff } from 'lucide-react';
 import { authService } from '../services/authService';
 import { Button } from './ui';
-import bundledLogo from '../assets/logo-baruna-inotek.svg';
+import bundledLogo from '../assets/logo-baruna-putih.png';
 import { config } from '../config';
 
 const logoUrl = config.logo.url || bundledLogo;

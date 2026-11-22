@@ -105,7 +105,7 @@ Backend notes:
 - Attribution to BMKG (mandatory) and Open-Meteo (CC BY 4.0) is shown in the forecast card and footer.
 
 ## To finish before production
-- Logo: put your file in `public/` and set `VITE_LOGO_URL=/your-file.png` in `.env` (or replace `src/assets/logo-baruna-inotek.svg`). The official white logo can be exported from
+- Logo: put your file in `public/` and set `VITE_LOGO_URL=/your-file.png` in `.env` (or replace `src/assets/logo-baruna-putih.png`, the official white logo used by default). The official white logo can be exported from
   Figma node **"SVG Logo Baruna Inotek B&W" (21037:140)**.
 - Mock device coordinates are illustrative points along the Ciliwung/Cisadane in Kota Bogor — real ones come from PostgreSQL.
 - Confirm the threshold values (100 / 200 / 500 cm) per site; they live in `src/config.js`.

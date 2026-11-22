@@ -32,7 +32,7 @@ export const config = {
   },
 
   logo: {
-    url: env.VITE_LOGO_URL || '', // e.g. /logo.png (file in /public). Empty = bundled placeholder
+    url: env.VITE_LOGO_URL || '', // e.g. /logo.png (file in /public). Empty = bundled official logo
   },
 
   user: {

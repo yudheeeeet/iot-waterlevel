@@ -3,10 +3,10 @@ import { Bell, LogOut } from 'lucide-react';
 import { config } from '../config';
 import { formatDateTime } from '../utils/format';
 import { displayStatus, statusMeta } from '../utils/status';
-import bundledLogo from '../assets/logo-baruna-inotek.svg';
+import bundledLogo from '../assets/logo-baruna-putih.png';
 
 // Your own logo: put the file in /public (e.g. public/logo.png) and set VITE_LOGO_URL=/logo.png in .env.
-// Without VITE_LOGO_URL the bundled src/assets/logo-baruna-inotek.svg is used.
+// Without VITE_LOGO_URL the bundled official white logo (src/assets/logo-baruna-putih.png) is used.
 const logoUrl = config.logo.url || bundledLogo;
 
 export default function Header({ devices, summary, lastUpdate, realtimeState, user, onLogout }) {
